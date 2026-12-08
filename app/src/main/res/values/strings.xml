@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="greeting">Привет, %1$s!</string>
+    <string name="missing_name">Имя не задано</string>
+    <string name="example_name">Александр</string>
+    <string name="initials">АГ</string>
+    <string name="compose_description">Jetpack Compose — это современный набор инструментов для создания пользовательского интерфейса (UI) на Android, разработанный Google</string>
+    <string name="press_me">Нажми на меня</string>
+    <string name="water_tracker">Трекер воды</string>
+    <string name="water_volume">%1$d мл</string>
+    <string name="add_water">+250 мл</string>
+    <string name="finish_day">Завершить день</string>
+    <string name="water_streak">Дней подряд с 1500 мл и больше: %1$d</string>
+    <string name="add_product">Добавить товар</string>
+    <string name="remove_product">Удалить товар</string>
+    <string name="free_delivery">Доставка бесплатная!</string>
+    <string name="cart_total">Товаров на сумму: %1$d рублей</string>
+    <string name="product_price">%1$s - %2$d рублей</string>
+</resources>
